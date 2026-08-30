@@ -21,6 +21,11 @@ final class Challenge
         return sprintf('%d + %d = ?', $this->left, $this->right);
     }
 
+    public function userId(): int
+    {
+        return $this->userId;
+    }
+
     public function expectedAnswer(): int
     {
         return $this->left + $this->right;

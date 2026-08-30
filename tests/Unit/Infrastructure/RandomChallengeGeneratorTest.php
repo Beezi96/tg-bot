@@ -22,10 +22,12 @@ final class RandomChallengeGeneratorTest extends TestCase
 
         $generator = new RandomChallengeGenerator($randomNumber);
 
-        $challenge = $generator->generator(1001);
+        $challenge = $generator->generate(1001);
 
         self::assertSame('11 + 22 = ?', $challenge->question());
         self::assertSame(33, $challenge->expectedAnswer());
+        self::assertSame(1001, $challenge->userId());
         self::assertSame([[1, 100], [1, 100]], $requestedRanges);
+
     }
 }

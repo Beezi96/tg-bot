@@ -15,7 +15,7 @@ final class RandomChallengeGenerator implements ChallengeGenerator
         $this->randomNumber = $randomNumber ?? static fn (int $min, int $max): int => random_int($min, $max);
 
     }
-    public function generator(int $userId): Challenge
+    public function generate(int $userId): Challenge
     {
         $left = ($this->randomNumber)(1, 100);
         $right = ($this->randomNumber)(1, 100);

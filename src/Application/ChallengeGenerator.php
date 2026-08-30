@@ -7,5 +7,5 @@ use App\Domain\Challenge;
 
 interface ChallengeGenerator
 {
-    public function generator(int $userId): Challenge;
+    public function generate(int $userId): Challenge;
 }
